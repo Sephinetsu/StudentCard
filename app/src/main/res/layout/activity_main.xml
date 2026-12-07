@@ -47,6 +47,7 @@
         android:textColor="#FFFFFF"
         android:textColorHint="#CBD5E1" />
 
+    //lovly
     <EditText
         android:id="@+id/etEmail"
         android:layout_width="match_parent"
